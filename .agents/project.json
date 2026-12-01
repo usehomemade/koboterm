@@ -1,0 +1,12 @@
+{
+  "name": "koboterm",
+  "tracker": {
+    "type": "backlog",
+    "dir": "backlog"
+  },
+  "ticketPattern": "TASK-\\d+",
+  "releaseFlow": "main-only",
+  "branches": {
+    "production": "main"
+  }
+}

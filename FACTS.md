@@ -1,6 +1,6 @@
 # koboterm facts
 
-- Tracker: none found (no Linear project, backlog folder or issue workflow in the repo). Unknown if one exists.
+- Tracker: Backlog.md (`backlog/`, CLI `backlog`).
 - Release flow: main only. Work goes straight to `main` on `origin` (git@github.com:usehomemade/koboterm.git). No CI workflows, no deploy; the device binary is built and pushed by hand with `tools/kobo-push`.
 - Toolchain: Rust stable via `rustup` (Homebrew, `cargo` lives in `/opt/homebrew/opt/rustup/bin`; add that to PATH), `zig` + `cargo-zigbuild` for cross-compiling.
 

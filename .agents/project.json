@@ -8,5 +8,22 @@
   "releaseFlow": "main-only",
   "branches": {
     "production": "main"
+  },
+  "verify": {
+    "base": "origin/main",
+    "rules": [
+      {
+        "name": "everything",
+        "paths": [
+          "**"
+        ],
+        "run": [
+          "cargo test"
+        ]
+      }
+    ],
+    "full": [
+      "cargo test"
+    ]
   }
 }
